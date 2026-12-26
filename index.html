@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Magic 🎂</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background decorations -->
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <div id="celebration-effects"></div>
+
+    <!-- Welcome Screen -->
+    <section id="welcome-screen" class="screen active">
+
+        <div class="glass-card welcome-card">
+
+            <div class="top-icon">🎀</div>
+
+            <p class="eyebrow">A LITTLE MAGIC FOR YOU</p>
+
+            <h1>Happy Birthday<span class="pink">!</span> 🎂</h1>
+
+            <p class="subtitle">
+                Someone special deserves a magical celebration.
+                Let's make this day unforgettable.
+            </p>
+
+            <div class="input-group">
+                <input
+                    type="text"
+                    id="birthday-name"
+                    placeholder="Enter Your Name..."
+                    maxlength="40"
+                    autocomplete="off"
+                />
+            </div>
+
+            <button id="open-celebration" class="primary-button">
+                Open for Celebration ✨
+            </button>
+
+            <p id="name-error" class="error-message"></p>
+
+            <div class="bottom-note">
+                Made with love, just for you ❤️
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Birthday Celebration Screen -->
+    <section id="birthday-screen" class="screen">
+
+        <div class="celebration-content">
+
+            <p class="eyebrow">TODAY IS YOUR SPECIAL DAY</p>
+
+            <h1 class="birthday-heading">
+                Happy Birthday,
+                <span id="display-name" class="pink"></span>!
+                ❤️
+            </h1>
+
+            <p class="subtitle">
+                May your life be filled with happiness,
+                love and beautiful memories.
+            </p>
+
+            <div class="cake-section">
+
+                <h2>Let's Cut the Cake! 🎂</h2>
+
+                <p class="instruction" id="cake-instruction">
+                    Make a wish and blow your candles.
+                </p>
+
+                <!-- Interactive cake -->
+                <div class="cake-wrapper">
+
+                    <div id="cake" class="cake">
+
+                        <!-- Candles -->
+                        <div class="candles" id="candles">
+
+                            <div class="candle candle-one">
+                                <div class="flame"></div>
+                                <div class="smoke"></div>
+                            </div>
+
+                            <div class="candle candle-two">
+                                <div class="flame"></div>
+                                <div class="smoke"></div>
+                            </div>
+
+                            <div class="candle candle-three">
+                                <div class="flame"></div>
+                                <div class="smoke"></div>
+                            </div>
+
+                        </div>
+
+                        <!-- Cake decorations -->
+                        <div class="cake-top">
+                            <div class="cake-cream"></div>
+                            <div class="cake-sprinkles"></div>
+                        </div>
+
+                        <div class="cake-middle">
+                            <div class="icing icing-top"></div>
+                            <div class="icing icing-bottom"></div>
+
+                            <div class="cake-decoration">
+                                <span>♥</span>
+                                <span>✦</span>
+                                <span>♥</span>
+                                <span>✦</span>
+                                <span>♥</span>
+                            </div>
+                        </div>
+
+                        <div class="cake-bottom"></div>
+
+                        <div class="cake-plate"></div>
+
+                    </div>
+
+                    <!-- Slice animation element -->
+                    <div id="cake-slice" class="cake-slice">
+                        🍰
+                    </div>
+
+                </div>
+
+                <div class="cake-buttons">
+
+                    <button id="blow-button" class="primary-button">
+                        🕯️ Blow the Candles
+                    </button>
+
+                    <button id="cut-button" class="secondary-button" disabled>
+                        🔪 Cut the Cake
+                    </button>
+
+                </div>
+
+                <p id="wish-message" class="wish-message"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Share Cake With Friends -->
+    <section id="friends-screen" class="screen">
+
+        <div class="glass-card friends-card">
+
+            <div class="top-icon">🍰</div>
+
+            <p class="eyebrow">SPREAD THE SWEETNESS</p>
+
+            <h1>Share Your Happiness</h1>
+
+            <p class="subtitle">
+                A birthday becomes even more special
+                when shared with friends.
+            </p>
+
+            <div class="friend-input-row">
+
+                <input
+                    type="text"
+                    id="friend-name"
+                    placeholder="Enter your friend's name..."
+                    maxlength="40"
+                    autocomplete="off"
+                />
+
+                <button id="add-friend" class="add-button">
+                    Add Friend +
+                </button>
+
+            </div>
+
+            <p id="friend-error" class="error-message"></p>
+
+            <div id="friends-list" class="friends-list"></div>
+
+            <button id="share-cake" class="primary-button share-button">
+                🎂 Share the Cake
+            </button>
+
+            <p class="bottom-note">
+                Sweet moments are better when shared. ❤️
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Final Cake Distribution Screen -->
+    <section id="final-screen" class="screen">
+
+        <div class="glass-card final-card">
+
+            <div class="top-icon">💝</div>
+
+            <p class="eyebrow">A SWEET SURPRISE</p>
+
+            <h1>Sweet Moments Are Better When Shared! ❤️</h1>
+
+            <p class="subtitle">
+                Everyone gets a little piece of your happiness.
+            </p>
+
+            <div id="distribution-container" class="distribution-grid"></div>
+
+            <button id="restart-button" class="primary-button">
+                Celebrate Again 🎉
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
